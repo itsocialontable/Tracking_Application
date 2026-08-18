@@ -1,0 +1,44 @@
+:root {
+  /* --- Color: cool ink + signal system (not a generic cream/terracotta) --- */
+  --ink-950: #10141c;
+  --ink-900: #161b26;
+  --ink-800: #1e2532;
+  --ink-700: #2a3242;
+  --ink-500: #6b7688;
+  --ink-300: #a7afbd;
+  --ink-100: #e7e9ee;
+
+  --base: #f4f5f8;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --border: #e2e5eb;
+  --border-strong: #ccd1db;
+
+  --brand: #2f6f5e;       /* checked-in / working */
+  --brand-ink: #1f4b3f;
+  --brand-tint: #e4f0ec;
+
+  --signal-amber: #c98a1c;  /* on break */
+  --signal-amber-tint: #faf1de;
+
+  --signal-red: #c4483f;    /* checked-out / error */
+  --signal-red-tint: #fbeae8;
+
+  --signal-slate: #8890a0;  /* offline / not started */
+  --signal-slate-tint: #eef0f3;
+
+  /* --- Type --- */
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* --- Shape / elevation --- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(16, 20, 28, 0.06);
+  --shadow-md: 0 4px 16px rgba(16, 20, 28, 0.08);
+  --shadow-lg: 0 12px 32px rgba(16, 20, 28, 0.14);
+
+  --sidebar-w: 236px;
+}
